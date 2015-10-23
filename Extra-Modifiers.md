@@ -15,4 +15,4 @@ Each of these modifiers is single use only.
 
 The vanilla Tinkers' Construct modifier class is [ModExtraModifier](https://github.com/SlimeKnights/TinkersConstruct/blob/master/src/main/java/tconstruct/modifiers/tools/ModExtraModifier.java)
 
-As of Tinkers' Modifiers v1.2, a custom modifier class has been added: [ModChangeModifiers](https://github.com/UnderMybrella/TiM/versions/Latest/org/abimon/mods/minecraft/tim/modifiers/ModChangeModifiers)
+As of Tinkers' Modifiers v1.2, a custom modifier class has been added: [ModChangeModifiers](https://github.com/UnderMybrella/TiM/blob/master/Versions/Latest/org/abimon/mods/minecraft/tmodifiers/modifiers/ModChangeModifiers.java)
